@@ -16,7 +16,9 @@ Contains information related to each lake's community composition and water qual
 R code used to conduct test space-for-time substitution assumptions with all data. Code is split into several sections. Data Prep: cleaning of data, alpha diversity calculations, LCBD(local contribution to beta diversity) calculations by lakes and then by year. These are then written into WQ.div a dataframe that contains Water quality variables and diversity calculation outputs. Next is the body of the code, the model comparisons between space-for-time and time-for-time approaches. Sections of code is organized by water quality variable: Temperature, total nitrogen, and then total phosphorus. Within each water quality variable code is split into running time-for-time models and space-for-time models. Each is then split into sections running models for each diversity metric alpha q=0, q=1, q=2 and then local contribution to beta diversity q=0, q=1, q=2. Following models is model population slope comparisons.   
 
 ### Sft-tft-bylakesize.R
-R code used to 
+R code used to conduct sensitivity analysis to compare large and small lakes. Code is set up as in the Sft-tft-wholecomparison.R script but duplicated for large (.L) and small lakes (.S) 
 
 ### Sft-tft-testbylandregion.R
+R code used to conduct sensitivity analysis to compare lakes on and off the Iowa South Iowa Drift Plains. Code is set up as in the Sft-tft-wholecomparison.R script but duplicated for on the Southern Iowa Drift Plaines (.S) and off the southern Iowa Drift plaines (.L) 
+
  
